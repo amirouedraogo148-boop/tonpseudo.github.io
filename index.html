@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Energy & Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Header Top avec effet bulle -->
+  <div class="header-top">
+    <!-- Bulles d'effet -->
+    <div class="bubbles">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="container">
+      <div class="top-left">
+        <img src="pp22.jpg" alt="Logo" class="logo-img" />
+        <span class="brand-name">Eco Energy & Solutions</span>
+      </div>
+
+      <div class="search-bar">
+        <form action="#" method="GET">
+          <input type="text" placeholder="Rechercher un produit..." aria-label="Recherche" />
+          <button type="submit" aria-label="Rechercher"><i class="fas fa-search"></i></button>
+        </form>
+      </div>
+
+      <div class="top-right">
+        <nav class="top-nav">
+          <a href="index.html" class="active">Accueil</a>
+          <div class="dropdown">
+            <a href="produits.html">Produits <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+              <a href="#"><i class="fas fa-video"></i> Vidéo Surveillance</a>
+               <div class="dropdown-content">
+            <a href="#">Caméra</a>
+            <a href="#">Enregistreur</a>
+            <div class="sub-dropdown">
+              <a href="#">Kits Caméra</a>
+              <div class="sub-dropdown-content">
+                <a href="#">Poe kits</a>
+                <a href="#">WiFi kits</a>
+              </div>
+            </div>
+              <a href="#"><i class="fas fa-bolt"></i> Énergie Solaire</a>
+              <a href="#"><i class="fas fa-map-marker-alt"></i> GPS</a>
+              <a href="#"><i class="fas fa-shield-alt"></i> Alarme de Sécurité</a>
+              <a href="#"><i class="fas fa-door-open"></i> Contrôle d'Accès</a>
+              <a href="#"><i class="fas fa-home"></i> Domotique</a>
+            </div>
+          </div>
+          <a href="#">Blog</a>
+        </nav>
+        <nav class="top-actions">
+          <a href="connexion.html">Connexion</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="panier.html" class="cart-icon">PANIER: <span id="cart-count">0</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Principal -->
+  <header class="main-header">
+    <div class="container">
+      <nav class="categories">
+        <div class="dropdown">
+          <a href="#"><i class="fas fa-video"></i> VIDÉO SURVEILLANCE</a>
+          <div class="dropdown-content">
+            <a href="#">Caméra</a>
+            <a href="#">Enregistreur</a>
+            <div class="sub-dropdown">
+              <a href="#">Kits Caméra</a>
+              <div class="sub-dropdown-content">
+                <a href="#">Poe kits</a>
+                <a href="#">WiFi kits</a>
+              </div>
+            </div>
+            <a href="#">Divers/Accessoires</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#"><i class="fas fa-bolt"></i> ÉNERGIE SOLAIRE</a>
+          <div class="dropdown-content">
+            <a href="#">Lampe Solaire</a>
+            <a href="#">Système Solaire</a>
+            <a href="#">Autres</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#"><i class="fas fa-map-marker-alt"></i> GPS</a>
+          <div class="dropdown-content">
+            <a href="#">Traceurs</a>
+            <a href="#">Accessoires</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#"><i class="fas fa-shield-alt"></i> ANTI INTRUSION</a>
+          <div class="dropdown-content">
+            <a href="#">Alarme</a>
+            <a href="#">Kit électrique</a>
+            <a href="#">Autres</a>
+          </div>
+        </div>
+        <a href="#"><i class="fas fa-door-open"></i> CONTRÔLE D'ACCÈS</a>
+        <a href="#"><i class="fas fa-home"></i> DOMOTIQUE</a>
+        <a href="profil.html" title="Mon profil"><i class="fas fa-user"></i> PROFIL</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CARROUSEL -->
+  <section class="hero-carousel">
+    <div class="carousel-item">
+      <div class="carousel-text">
+        <h3></h3>
+        <h1></h1>
+    
+        <div class="price-tag">
+          <span></span>
+          <small></small>
+        </div>
+        <div class="offer-note">
+          *Offre réservée aux particuliers.
+        </div>
+      </div>
+      <div class="carousel-image">
+        <img src=".jpg" alt="Kit solaire Plug & Play" />
+      </div>
+    </div>
+  </section>
+
+   <!-- Produits populaires -->
+  <section class="popular-products">
+    <div class="container">
+      <h2 class="section-title">Nos produits les plus populaires</h2>
+      <div class="product-grid">
+        <!-- Produit 1 -->
+        <div class="product-card" data-id="1">
+          <img src="assets/images/produit1.jpg" alt="Caméra HD 1080p">
+          <h3>Caméra HD 1080p</h3>
+          <p class="price">45 000 FCFA</p>
+          <button class="add-to-cart-btn" onclick="addToCart('1', 'Caméra HD 1080p', 45000)">
+            Ajouter au panier
+          </button>
+          <button class="add-to-fav-btn">❤</button>
+        </div>
+        <!-- Produit 2 -->
+        <div class="product-card" data-id="2">
+          <img src="assets/images/produit2.jpg" alt="Kit Solaire 500W">
+          <h3>Kit Solaire 500W</h3>
+          <p class="price">180 000 FCFA</p>
+          <button class="add-to-cart-btn" onclick="addToCart('2', 'Kit Solaire 500W', 180000)">
+            Ajouter au panier
+          </button>
+          <button class="add-to-fav-btn">❤</button>
+        </div>
+        <!-- Produit 3 -->
+        <div class="product-card" data-id="3">
+          <img src="assets/images/produit3.jpg" alt="Serrure Connectée">
+          <h3>Serrure Connectée</h3>
+          <p class="price">65 000 FCFA</p>
+          <button class="add-to-cart-btn" onclick="addToCart('3', 'Serrure Connectée', 65000)">
+            Ajouter au panier
+          </button>
+          <button class="add-to-fav-btn">❤</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Contactez-nous</h2>
+      <div class="contact-container">
+        <div class="contact-form">
+          <form>
+            <div class="form-group">
+              <input type="text" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Votre email" required />
+            </div>
+            <div class="form-group">
+              <input type="tel" placeholder="Téléphone (optionnel)" />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Votre message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="cta-button">Envoyer</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="contact-details">
+            <p><strong>📍 Adresse :</strong> 306 Rue des Écoles, Paspanga, Ouagadougou</p>
+            <p><strong>📞 Téléphone :</strong> <a href="#">+226 76 37 50 50</a></p>
+            <p><strong>✉️ Email :</strong> <a href="mailto:eesolutions@yahoo.com">eesolutions@yahoo.com</a></p>
+            <p><strong>🕒 Horaires :</strong> Lundi–Samedi, 8h–18h</p>
+          </div>
+          <div class="map-placeholder">
+            <div style="background:#eee; height:250px; display:flex; align-items:center; justify-content:center; border-radius:8px; color:#666;">
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3873.847206938781!2d-1.519123!3d12.370123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x123456789abcdef!2s306+Rue+des+Écoles,+Dapoya,+Ouagadougou!5e0!3m2!1sfr!2sbf!4v1690000000000" width="100%" height="250" style="border:0;" allowfullscreen loading="lazy"> 
+</iframe> 
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- À propos -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-title">À propos de nous</h2>
+      <div class="about-content">
+        <p class="intro-text">
+          <strong>ECO ENERGY & SOLUTIONS</strong> est une entreprise établie à Ouagadougou, située à Paspanga, sur la rue des écoles à la porte 306.<br>
+          Elle est une société spécialisée dans les solutions technologiques modernes pour l’énergie et la sécurité.
+        </p>
+
+        <h3>Nos domaines d’activité :</h3>
+
+        <div class="domain">
+          <i class="fas fa-bolt domain-icon"></i>
+          <div>
+            <h4>1. Travaux Électriques & Installation Solaire</h4>
+            <ul>
+              <li>Conception et réalisation d’installations électriques.</li>
+              <li>Mise en place de systèmes solaires photovoltaïques autonomes et hybrides.</li>
+              <li>Études et dimensionnement pour optimiser la consommation énergétique.</li>
+              <li>Maintenance et dépannage.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="domain">
+          <i class="fas fa-video domain-icon"></i>
+          <div>
+            <h4>2. Vidéo Surveillance & Équipements de Sécurité</h4>
+            <ul>
+              <li>Installation de caméras IP, analogiques et sans fil.</li>
+              <li>Fourniture et configuration de NVR/DVR.</li>
+              <li>Alarmes anti-intrusion et systèmes de détection incendie.</li>
+              <li>Solutions de supervision à distance (PC, smartphone, tablette).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="domain">
+          <i class="fas fa-door-open domain-icon"></i>
+          <div>
+            <h4>3. Contrôle d’Accès & Domotique</h4>
+            <ul>
+              <li>Installation de systèmes de contrôle d’accès (badges, biométrie, reconnaissance faciale).</li>
+              <li>Interphones et visiophones.</li>
+              <li>Système domotique (gestion intelligente de l’éclairage, climatisation, portail automatique).</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="conclusion">
+          Nous accompagnons nos clients – particuliers, entreprises et institutions – dans la mise en place d’installations fiables certifiées aux normes en vigueur, innovantes et adaptées à leurs besoins tout en optant pour du matériel sûr et solide – avec un bon rapport qualité / prix et des solutions éco-inclusives.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/22676375050" target="_blank" class="whatsapp-float" aria-label="Discuter sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Eco Energy & Solutions. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+<script>
+  // Fonction pour ajouter un produit au panier
+  function addToCart(id, name, price) {
+    // Récupère le panier actuel ou crée un nouveau tableau
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    
+    // Vérifie si le produit est déjà dans le panier
+    const existingItem = cart.find(item => item.id === id);
+    
+    if (existingItem) {
+      // Incrémente la quantité
+      existingItem.quantity += 1;
+    } else {
+      // Ajoute un nouvel article
+      cart.push({
+        id: id,
+        name: name,
+        price: price,
+        quantity: 1,
+        image: `assets/images/produit${id}.jpg`
+      });
+    }
+    
+    // Sauvegarde dans localStorage
+    localStorage.setItem('cart', JSON.stringify(cart));
+    
+    // Met à jour le compteur du panier dans le header
+    updateCartCount();
+    
+    // Optionnel : notification visuelle
+    alert(`✅ ${name} a été ajouté au panier !`);
+  }
+
+  // Fonction pour mettre à jour le compteur (ex: PANIER: 3)
+  function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalCount = cart.reduce((total, item) => total + item.quantity, 0);
+    
+    const cartCountElement = document.getElementById('cart-count');
+    if (cartCountElement) {
+      cartCountElement.textContent = totalCount;
+    }
+  }
+
+  // Met à jour le compteur au chargement de la page
+  document.addEventListener('DOMContentLoaded', function() {
+    updateCartCount();
+  });
+</script>
+
+</body>
+</html>
